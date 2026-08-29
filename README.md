@@ -1,6 +1,6 @@
 # HR Analytics Dashboard Using Tableau
 
-![HR Analytics Dashboard Using Tableau](images/dashboard.png)
+![HR Analytics Dashboard Using Tableau](Images/dashboard.png)
 
 ## 📊 Project Overview
 
